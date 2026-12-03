@@ -8,7 +8,7 @@ Design and FE analysis in SolidWorks and Abaqus of an AISI 17-4 PH H1100 robotic
 ---
 # Design and Finite Element Analysis of a Robotic Arm Linkage Segment (DAE-014)
 
-This project was created for the second assignment (**DAE-014**) of **Digital Multiphysics Simulation for Machine Design** (Master's Degree in Digital Automation Engineering) by **Antonio Iodice**. The primary objective is to minimize the mass of a robotic arm link while comparing three structural iterations based on mechanical performance, stress levels, and stiffness.
+This project was created for the second assignment (**DAE-014**) of **Digital Multiphysics Simulation for Machine Design** (Master's Degree in Digital Automation Engineering). The primary objective is to minimize the mass of a robotic arm link while comparing three structural iterations based on mechanical performance, stress levels, and stiffness.
 
 The selected material is **AISI 17-4 PH H1100** precipitation-hardened stainless steel (`rho = 7900 kg/m^3 = 7.9e-9 t/mm^3`, `E = 210 GPa`, `nu = 0.30`, yield strength `sigma_y = 876 MPa`), with a minimum thickness `>= 1.0 mm` and minimum local radius of curvature `>= 2.0 mm`. The layout features a `300 mm` longitudinal center-to-center distance between the four constrained holes and the load hole, with a `1000 N` static load applied at the Reference Point at `75°` clockwise from the horizontal axis (`F2 ~ -965.93 N`, `F3 ~ -258.85 N` via kinematic coupling). Design targets require a yield safety factor `n_y = sigma_y / sigma_vM,max >= 1.5` (hence `sigma_vM,max <= 584 MPa`) and a resultant Reference Point deflection `u_RP <= 2.0 mm`.
 
@@ -31,7 +31,7 @@ A mesh refinement study was performed on this selected model by increasing mesh 
 
 # Progettazione e Analisi agli Elementi Finiti di un Link di Braccio Robotico (DAE-014)
 
-Questo progetto è stato sviluppato per il secondo assignment (**DAE-014**) del corso di **Digital Multiphysics Simulation for Machine Design** (Laurea Magistrale in Digital Automation Engineering) ed è firmato da **Antonio Iodice**. L'obiettivo principale è ridurre la massa del componente strutturale del braccio robotico confrontando tre iterazioni progettuali in termini di comportamento meccanico, tensioni e rigidezza.
+Questo progetto è stato sviluppato per il secondo assignment (**DAE-014**) del corso di **Digital Multiphysics Simulation for Machine Design** (Laurea Magistrale in Digital Automation Engineering). L'obiettivo principale è ridurre la massa del componente strutturale del braccio robotico confrontando tre iterazioni progettuali in termini di comportamento meccanico, tensioni e rigidezza.
 
 Il materiale adottato è l'acciaio inossidabile indurito per precipitazione **AISI 17-4 PH H1100** (`rho = 7900 kg/m^3 = 7.9e-9 t/mm^3`, `E = 210 GPa`, `nu = 0.30`, tensione di snervamento `sigma_y = 876 MPa`), con spessore minimo `>= 1.0 mm` e raggio minimo di curvatura locale `>= 2.0 mm`. La geometria presenta un interasse longitudinale di `300 mm` tra i 4 fori di vincolo e il foro di carico, con un carico statico di `1000 N` applicato al Reference Point a `75°` in senso orario rispetto all'asse orizzontale (`F2 ~ -965.93 N`, `F3 ~ -258.85 N` tramite accoppiamento cinematico). I requisiti di progetto impongono un coefficiente di sicurezza a snervamento `n_y = sigma_y / sigma_vM,max >= 1.5` (quindi `sigma_vM,max <= 584 MPa`) e uno spostamento risultante sul Reference Point `u_RP <= 2.0 mm`.
 
